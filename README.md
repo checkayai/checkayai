@@ -1,8 +1,15 @@
-# أي AI؟ — checkayai
+# الدال | Aldaal
 
-**لكل مهمة أداتها.**
+**وجهتك في عالم الذكاء الاصطناعي — ابدأ بالمهمة لا بالأداة.**
 
-صف مهمتك، نرشّح لك أداة الذكاء الاصطناعي الأنسب لمهمتك، واعرف لماذا.
+الدال منصة تقنية مستقلة تساعد المستخدم على اختيار أداة الذكاء الاصطناعي الأنسب لمهمته، بالاستناد إلى الأدلة والتقييمات والمقارنات والاختبارات العملية.
 
-👉 [جرّب الآن على checkayai.com](https://checkayai.com)
+👉 [جرّب الآن على aldaal.net](https://aldaal.net)
 
+---
+
+**Your Guide to AI — Start with the task, not the tool.**
+
+Aldaal is an independent AI tool decision engine that helps users find the right AI tool for their specific task through evidence, evaluations, comparisons, and practical benchmarks.
+
+👉 [Try it now at aldaal.net](https://aldaal.net)
